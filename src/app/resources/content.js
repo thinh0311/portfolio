@@ -1,24 +1,24 @@
 import { InlineCode } from "@/once-ui/components";
 
 const person = {
-  firstName: "Do",
+  firstName: "Do Van",
   lastName: "Thinh",
   get name() {
     return `${this.firstName} ${this.lastName}`;
   },
-  role: "Design Engineer",
+  role: "Junior Frontend Developer",
   avatar: "/images/avatar.jpg",
-  location: "Asia/Jakarta", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
-  languages: ["English", "Bahasa"], // optional: Leave the array empty if you don't want to display languages
+  location: "Asia/Ho_Chi_Minh", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
+  languages: ["Vietnamese", "English"], // optional: Leave the array empty if you don't want to display languages
 };
 
 const newsletter = {
   display: true,
-  title: <>Subscribe to {person.firstName}'s Newsletter</>,
+  title: <>Subscribe to {person.lastName}'s Newsletter</>,
   description: (
     <>
-      I occasionally write about design, technology, and share thoughts on the
-      intersection of creativity and engineering.
+      I occasionally write about frontend development, mobile apps, and share
+      thoughts on building scalable digital products.
     </>
   ),
 };
@@ -29,12 +29,12 @@ const social = [
   {
     name: "GitHub",
     icon: "github",
-    link: "https://github.com/once-ui-system/nextjs-starter",
+    link: "https://github.com/thinh0311",
   },
   {
     name: "LinkedIn",
     icon: "linkedin",
-    link: "https://www.linkedin.com/company/once-ui/",
+    link: "https://www.linkedin.com/in/do-van-thinh-635864196",
   },
   {
     name: "X",
@@ -44,7 +44,12 @@ const social = [
   {
     name: "Email",
     icon: "email",
-    link: "mailto:example@gmail.com",
+    link: "mailto:thinhxt2000@gmail.com",
+  },
+  {
+    name: "0398749931",
+    icon: "phone",
+    link: "tel:0398749931",
   },
 ];
 
@@ -52,12 +57,12 @@ const home = {
   label: "Home",
   title: `${person.name}'s Portfolio`,
   description: `Portfolio website showcasing my work as a ${person.role}`,
-  headline: <>Design engineer and builder</>,
+  headline: <>Junior Frontend Developer</>,
   subline: (
     <>
-      I'm Selene, a design engineer at <InlineCode>FLY</InlineCode>, where I
-      craft intuitive
-      <br /> user experiences. After hours, I build my own projects.
+      I'm {person.name}, a Frontend & Mobile Developer with 3 years of
+      experience building scalable, production-ready web apps, mobile apps, and
+      mini apps.
     </>
   ),
 };
@@ -74,7 +79,7 @@ const about = {
     display: true,
   },
   calendar: {
-    display: true,
+    display: false,
     link: "https://cal.com",
   },
   intro: {
@@ -82,10 +87,10 @@ const about = {
     title: "Introduction",
     description: (
       <>
-        Selene is a Jakarta-based design engineer with a passion for
-        transforming complex challenges into simple, elegant design solutions.
-        Her work spans digital interfaces, interactive experiences, and the
-        convergence of design and technology.
+        Junior Frontend Developer with 3 years of experience building scalable,
+        production-ready mobile applications, websites, and mini apps. Strong
+        expertise in security, performance, stability, and modular architecture.
+        Experienced in leading small teams.
       </>
     ),
   },
@@ -94,42 +99,52 @@ const about = {
     title: "Work Experience",
     experiences: [
       {
-        company: "FLY",
-        timeframe: "2022 - Present",
-        role: "Senior Design Engineer",
+        company: "APPIFAI CO.,LTD",
+        timeframe: "09/2023 - 07/2026",
+        role: "Junior Frontend Developer",
         achievements: [
           <>
-            Redesigned the UI/UX for the FLY platform, resulting in a 20%
-            increase in user engagement and 30% faster load times.
+            Develop end-to-end mobile and web applications for multiple client
+            projects.
           </>,
           <>
-            Spearheaded the integration of AI tools into design workflows,
-            enabling designers to iterate 50% faster.
+            Designed scalable React and React Native architectures for
+            production environments.
+          </>,
+          <>
+            Supported and guided 1 intern frontend developer; conducted code
+            reviews and task planning.
+          </>,
+          <>
+            Worked directly with clients to clarify requirements and deliver
+            solutions.
           </>,
         ],
-        images: [
-          // optional: leave the array empty if you don't want to display images
-          {
-            src: "/images/projects/project-01/cover-01.jpg",
-            alt: "Once UI Project",
-            width: 16,
-            height: 9,
-          },
-        ],
+        images: [],
       },
       {
-        company: "Creativ3",
-        timeframe: "2018 - 2022",
-        role: "Lead Designer",
+        company: "LARION CO.,LTD",
+        timeframe: "03/2023 - 09/2023",
+        role: "Mobile Developer",
+        achievements: [
+          <>Developed internal-use mobile application clients.</>,
+          <>
+            Implemented user-friendly features under the direction of team
+            leads.
+          </>,
+        ],
+        images: [],
+      },
+      {
+        company: "DATVIET CO.,LTD",
+        timeframe: "10/2022 - 01/2023",
+        role: "Intern React Native Developer",
         achievements: [
           <>
-            Developed a design system that unified the brand across multiple
-            platforms, improving design consistency by 40%.
+            Developed new features and maintained existing ones under the
+            direction of team leads.
           </>,
-          <>
-            Led a cross-functional team to launch a new product line,
-            contributing to a 15% increase in overall company revenue.
-          </>,
+          <>Learned basic and advanced React Native concepts.</>,
         ],
         images: [],
       },
@@ -137,15 +152,11 @@ const about = {
   },
   studies: {
     display: true, // set to false to hide this section
-    title: "Studies",
+    title: "Education",
     institutions: [
       {
-        name: "University of Jakarta",
-        description: <>Studied software engineering.</>,
-      },
-      {
-        name: "Build the Future",
-        description: <>Studied online marketing and personal branding.</>,
+        name: "Posts and Telecommunications Institute of Technology",
+        description: <>Information Technology (2018 - 2023).</>,
       },
     ],
   },
@@ -154,40 +165,43 @@ const about = {
     title: "Technical skills",
     skills: [
       {
-        title: "Figma",
+        title: "Web Development",
         description: (
-          <>Able to prototype in Figma with Once UI with unnatural speed.</>
+          <>
+            ReactJS, NextJS, Tailwind CSS, TypeScript, Vite, MUI Design, Zalo
+            Mini App, Recharts.
+          </>
         ),
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/cover-02.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-          {
-            src: "/images/projects/project-01/cover-03.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-        ],
+        images: [],
       },
       {
-        title: "Next.js",
+        title: "Mobile Development",
+        description: <>React Native, Expo, TypeScript, MoMo Mini App.</>,
+        images: [],
+      },
+      {
+        title: "Architecture & State Management",
         description: (
-          <>Building next gen apps with Next.js + Once UI + Supabase.</>
+          <>
+            Zustand, Redux, React Query, MMKV, Redux Toolkit, Context API.
+          </>
         ),
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/cover-04.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-        ],
+        images: [],
+      },
+      {
+        title: "Real-time & Native Integrations",
+        description: (
+          <>
+            WebRTC (Janus Gateway), Socket.io, Firebase (FCM), MoEngage, Google
+            Maps SDK, real-time tracking.
+          </>
+        ),
+        images: [],
+      },
+      {
+        title: "Tools",
+        description: <>Xcode, Android Studio, Git, Jira, Bitbucket, AI.</>,
+        images: [],
       },
     ],
   },

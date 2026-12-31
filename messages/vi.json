@@ -1,0 +1,98 @@
+{
+  "about": {
+    "description": "Tìm hiểu về {name}, {role} tại {location}",
+    "intro": {
+      "description": "Junior Frontend Developer với 3 năm kinh nghiệm xây dựng ứng dụng di động, website và mini app sẵn sàng cho production với khả năng mở rộng cao. Thế mạnh về bảo mật, hiệu năng, tính ổn định và kiến trúc module hóa. Có kinh nghiệm dẫn dắt nhóm nhỏ.",
+      "title": "Tóm tắt"
+    },
+    "label": "Giới thiệu",
+    "studies": {
+      "institutions": {
+        "PTIT": {
+          "description": "Công nghệ Thông tin (2018 - 2023).",
+          "name": "Học viện Công nghệ Bưu chính Viễn thông (PTIT)"
+        }
+      },
+      "title": "Học vấn"
+    },
+    "technical": {
+      "skills": {
+        "MobileDevelopment": {
+          "description": "React Native, Expo, TypeScript, MoMo Mini App.",
+          "title": "Phát triển Mobile"
+        },
+        "RealtimeNative": {
+          "description": "WebRTC (Janus Gateway), Socket.io, Firebase (FCM), MoEngage, Google Maps SDK, theo dõi vị trí thời gian thực.",
+          "title": "Real-time, Tích hợp Native & Bản đồ"
+        },
+        "StateManagement": {
+          "description": "Zustand, Redux, React Query, MMKV, Redux Toolkit, Context API.",
+          "title": "Kiến trúc & Quản lý State"
+        },
+        "Tools": {
+          "description": "Xcode, Android Studio, Git, Jira, Bitbucket, AI. Tiếng Anh: Cơ bản.",
+          "title": "Công cụ & Ngoại ngữ"
+        },
+        "WebDevelopment": {
+          "description": "ReactJS, NextJS, Tailwind CSS, TypeScript, Vite, MUI Design, Zalo Mini App, Recharts.",
+          "title": "Phát triển Web"
+        }
+      },
+      "title": "Kỹ năng chuyên môn"
+    },
+    "title": "Về tôi",
+    "work": {
+      "experiences": {
+        "APPIFAI": {
+          "achievements": "Phát triển ứng dụng mobile và web end-to-end cho nhiều dự án khách hàng.;Thiết kế kiến trúc React và React Native có khả năng mở rộng cho môi trường production.;Hỗ trợ và hướng dẫn 1 thực tập sinh frontend, thực hiện code review và lập kế hoạch công việc.;Làm việc trực tiếp với khách hàng để làm rõ yêu cầu và bàn giao giải pháp.",
+          "role": "Junior Frontend Developer",
+          "timeframe": "09/2023 - 07/2026"
+        },
+        "DATVIET": {
+          "achievements": "Phát triển tính năng mới và bảo trì các tính năng hiện có dưới sự hướng dẫn của team lead.;Học hỏi và áp dụng kiến thức React Native từ cơ bản đến nâng cao.",
+          "role": "Thực tập sinh React Native Developer",
+          "timeframe": "10/2022 - 01/2023"
+        },
+        "LARION": {
+          "achievements": "Phát triển các ứng dụng di động client phục vụ nội bộ.;Triển khai các tính năng thân thiện với người dùng dưới sự hướng dẫn của team lead.",
+          "role": "Mobile Developer",
+          "timeframe": "03/2023 - 09/2023"
+        }
+      },
+      "title": "Kinh nghiệm làm việc"
+    }
+  },
+  "blog": {
+    "description": "Đọc các bài viết gần đây của {name}",
+    "label": "Blog",
+    "title": "Chia sẻ về frontend và mobile..."
+  },
+  "gallery": {
+    "description": "Bộ sưu tập ảnh của {name}",
+    "label": "Thư viện ảnh",
+    "title": "Bộ sưu tập ảnh"
+  },
+  "home": {
+    "description": "Trang portfolio giới thiệu các dự án của tôi với vai trò {role}",
+    "headline": "Junior Frontend Developer",
+    "label": "Trang chủ",
+    "subline": "Tôi là Đỗ Văn Thịnh, lập trình viên Frontend & Mobile với 3 năm kinh nghiệm xây dựng website, ứng dụng di động và mini app sẵn sàng cho môi trường production.",
+    "title": "Portfolio của {name}"
+  },
+  "newsletter": {
+    "button": "Đăng ký",
+    "description": "Tôi thỉnh thoảng chia sẻ về lập trình frontend, ứng dụng di động và kinh nghiệm xây dựng sản phẩm số có khả năng mở rộng.",
+    "title": "Liên hệ"
+  },
+  "person": {
+    "role": "Frontend Developer"
+  },
+  "projectCard": {
+    "label": "Xem chi tiết dự án"
+  },
+  "work": {
+    "description": "Các dự án web, mobile và mini app của {name}",
+    "label": "Dự án",
+    "title": "Dự án của tôi"
+  }
+}

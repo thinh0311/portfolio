@@ -1,11 +1,11 @@
 const baseURL = 'demo.magic-portfolio.com'
 
 // Enable localization
-const i18n = false;
+const i18n = true;
 
 // Manage localized content in the messages folder
 const i18nOptions = {
-    locales: ['en'],            // A list of all locales that are supported, e.g. ['en','id']
+    locales: ['en', 'vi'],      // A list of all locales that are supported, e.g. ['en','vi']
     defaultLocale: 'en'         // Locale used by default and as a fallback
 }
 

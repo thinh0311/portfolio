@@ -1,81 +1,98 @@
 {
-    "person": {
-        "role": "Design Engineer"
+  "about": {
+    "description": "Meet {name}, {role} from {location}",
+    "intro": {
+      "description": "Junior Frontend Developer with 3 years of experience building scalable, production-ready mobile applications, websites, and mini apps. Strong expertise in security, performance, stability, and modular architecture. Experienced in leading small teams.",
+      "title": "Summary"
     },
-    "newsletter": {
-        "title": "Subscribe to {firstName}'s Newsletter",
-        "description": "I occasionally write about design, technology, and share thoughts on the intersection of creativity and engineering",
-        "button": "Sign up"
-    },
-    "home": {
-        "label": "Home",
-        "title": "{name}'s Portfolio",
-        "description": "Portfolio website showcasing my work as a {role}",
-        "headline": "Design engineer and builder",
-        "subline": "I'm Selene, a design engineer at FLY, where I craft intuitive user experiences. After hours, I build my own projects."
-    },
-    "about": {
-        "label": "About",
-        "title": "About me",
-        "description": "Meet {name}, {role} from {location}",
-        "intro": {
-            "title": "Introduction",
-            "description": "Selene is a Jakarta-based design engineer with a passion for transforming complex challenges into simple, elegant design solutions. Her work spans digital interfaces, interactive experiences, and the convergence of design and technology."
-        },
-        "work": {
-            "title": "Work Experience",
-            "experiences": {
-                "FLY": {
-                    "timeframe": "2022 - Present",
-                    "role": "Senior Design Engineer",
-                    "achievements": "Redesigned the UI/UX for the FLY platform, resulting in a 20% increase in user engagement and 30% faster load times.;Spearheaded the integration of AI tools into design workflows, enabling designers to iterate 50% faster."
-                },
-                "Creativ3": {
-                    "timeframe": "2018 - 2022",
-                    "role": "Lead Designer",
-                    "achievements": "Developed a design system that unified the brand across multiple platforms, improving design consistency by 40%.;Led a cross-functional team to launch a new product line, contributing to a 15% increase in overall company revenue."
-                }
-            }
-        },
-        "studies": {
-            "title": "Studies",
-            "institutions": {
-                "University of Jakarta": {
-                    "description": "Studied software engineering."
-                },
-                "Build the Future": {
-                    "description": "Studied online marketing and personal branding."
-                }
-            }
-        },
-        "technical": {
-            "title": "Technical skills",
-            "skills": {
-                "Figma": {
-                    "description": "Able to prototype in Figma with Once UI with unnatural speed."
-                },
-                "Nextjs": {
-                    "description": "Building next gen apps with Next.js + Once UI + Supabase."
-                }
-            }
+    "label": "About",
+    "studies": {
+      "institutions": {
+        "PTIT": {
+          "description": "Information Technology (2018 - 2023).",
+          "name": "Posts and Telecommunications Institute of Technology"
         }
+      },
+      "title": "Education"
     },
-    "blog": {
-        "label": "Blog",
-        "title": "Writing about design and tech...",
-        "description": "Read what {name} has been up to recently"
+    "technical": {
+      "skills": {
+        "MobileDevelopment": {
+          "description": "React Native, Expo, TypeScript, MoMo Mini App.",
+          "title": "Mobile Development"
+        },
+        "RealtimeNative": {
+          "description": "WebRTC (Janus Gateway), Socket.io, Firebase (FCM), MoEngage, Google Maps SDK, real-time tracking.",
+          "title": "Real-time, Native Integration & Maps"
+        },
+        "StateManagement": {
+          "description": "Zustand, Redux, React Query, MMKV, Redux Toolkit, Context API.",
+          "title": "Architecture & State Management"
+        },
+        "Tools": {
+          "description": "Xcode, Android Studio, Git, Jira, Bitbucket, AI. English: Basic.",
+          "title": "Tools & English"
+        },
+        "WebDevelopment": {
+          "description": "ReactJS, NextJS, Tailwind CSS, TypeScript, Vite, MUI Design, Zalo Mini App, Recharts.",
+          "title": "Web Development"
+        }
+      },
+      "title": "Technical Skills"
     },
+    "title": "About me",
     "work": {
-        "label": "Work",
-        "title": "My projects",
-        "description": "Design and dev projects by {name}"
-    },
-    "gallery": {
-        "label": "Gallery",
-        "title": "My photo gallery",
-        "description": "A photo collection by {name}"
-    },
-    "projectCard": {
-        "label": "Read Case Study"
+      "experiences": {
+        "APPIFAI": {
+          "achievements": "Develop end-to-end mobile and web applications for multiple client projects.;Designed scalable React and React Native architectures for production environments.;Supported and guided 1 intern frontend developer, conducted code reviews and task planning.;Worked directly with clients to clarify requirements and deliver solutions.",
+          "role": "Junior Frontend Developer",
+          "timeframe": "09/2023 - 07/2026"
+        },
+        "DATVIET": {
+          "achievements": "Developed new features and maintained existing ones under the direction of team leads.;Learned the basics and advanced concepts of React Native.",
+          "role": "Intern React Native Developer",
+          "timeframe": "10/2022 - 01/2023"
+        },
+        "LARION": {
+          "achievements": "Developed internal-use mobile application clients.;Implemented user-friendly features under the direction of team leads.",
+          "role": "Mobile Developer",
+          "timeframe": "03/2023 - 09/2023"
+        }
+      },
+      "title": "Work Experience"
     }
+  },
+  "blog": {
+    "description": "Read what {name} has been up to recently",
+    "label": "Blog",
+    "title": "Writing about frontend and mobile dev..."
+  },
+  "gallery": {
+    "description": "A photo collection by {name}",
+    "label": "Gallery",
+    "title": "My photo gallery"
+  },
+  "home": {
+    "description": "Portfolio website showcasing my work as a {role}",
+    "headline": "Junior Frontend Developer",
+    "label": "Home",
+    "subline": "I'm Do Van Thinh, a Frontend & Mobile Developer with 3 years of experience building scalable, production-ready web apps, mobile apps, and mini apps.",
+    "title": "{name}'s Portfolio"
+  },
+  "newsletter": {
+    "button": "Sign up",
+    "description": "I occasionally write about frontend development, mobile apps, and share thoughts on building scalable digital products.",
+    "title": "Contact"
+  },
+  "person": {
+    "role": "Frontend Developer"
+  },
+  "projectCard": {
+    "label": "Read Case Study"
+  },
+  "work": {
+    "description": "Web, mobile, and mini app projects by {name}",
+    "label": "Work",
+    "title": "My projects"
+  }
 }
